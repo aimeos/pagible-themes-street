@@ -134,13 +134,16 @@ footer.cms-content .cards .card-list {
     gap: 2rem;
 }
 
-footer.cms-content .cards .card-item {
+footer.cms-content .cards .card-list .card-item,
+footer.cms-content .cards .card-list .card-item:hover {
     padding: 0;
     border: 0;
     box-shadow: none;
     color: #F3E6D3;
     background: transparent;
     transform: none;
+    rotate: none;
+    transition: none;
 }
 
 footer.cms-content .cards .card-text {
